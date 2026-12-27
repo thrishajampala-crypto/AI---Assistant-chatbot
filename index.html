@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Chatbot</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Chat Button -->
+    <div id="chatbot-icon">
+        💬
+    </div>
+<!-- Chatbot Window -->
+    <div id="chatbot-container" class="hidden">
+
+        <!-- Header -->
+        <div id="chatbot-header">
+
+            <div class="bot-title">
+                <span class="bot-avatar">🤖</span>
+
+                <div>
+                    <div class="bot-name">AI Assistant</div>
+                    <div class="bot-status">
+                        ● Online
+                    </div>
+                </div>
+            </div>
+
+            <button id="close-btn">&times;</button>
+
+        </div>
+
+
+        <!-- Chat Area -->
+        <div id="chatbot-body">
+
+            <div id="chatbot-messages">
+
+                <!-- Welcome message -->
+                <div class="message bot">
+                    Hello! 👋<br>
+                    I'm your AI assistant. How can I help you today?
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Input Area -->
+        <div id="chatbot-input-container">
+
+            <input
+                type="text"
+                id="chatbot-input"
+                placeholder="Type your message..."
+                autocomplete="off"
+            >
+
+            <button id="send-btn">
+                ➤
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
